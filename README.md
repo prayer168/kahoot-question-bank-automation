@@ -224,3 +224,7 @@ python3 -m venv .venv
 [技能指令](kahoot-question-bank-automation/SKILL.md) · [題庫格式與命令列](kahoot-question-bank-automation/references/workflow.md) · [網站操作與驗收](kahoot-question-bank-automation/references/browser.md) · [Playwright 範例](kahoot-question-bank-automation/references/creator-playwright.md)
 
 本專案是獨立教學輔助工具，未代表 Kahoot! 或 OpenAI。網站介面、可用題型及帳號權限可能變動。
+
+## Wayground
+
+使用完整 JSON 題庫匯出 Wayground 或核對教師端讀回時，請參閱[匯出與驗收流程](kahoot-question-bank-automation/references/wayground.md)。
