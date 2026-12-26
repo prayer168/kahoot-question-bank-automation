@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kahoot 智慧命題與自動匯入"
+  short_description: "從教材建立 Kahoot 題庫，逐項查證、批次匯入、追加及驗收歸檔"
+  default_prompt: "使用 $kahoot-question-bank-automation 建置並查核 Kahoot 題庫，依指定範圍匯入並驗收。"

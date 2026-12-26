@@ -1,0 +1,15 @@
+/*
+!/.gitignore
+!/README.md
+!/kahoot-question-bank-automation/
+/kahoot-question-bank-automation/*
+!/kahoot-question-bank-automation/SKILL.md
+!/kahoot-question-bank-automation/agents/
+!/kahoot-question-bank-automation/references/
+!/kahoot-question-bank-automation/scripts/
+!/kahoot-question-bank-automation/assets/
+/kahoot-question-bank-automation/*/*
+!/kahoot-question-bank-automation/agents/openai.yaml
+!/kahoot-question-bank-automation/references/*.md
+!/kahoot-question-bank-automation/scripts/*.py
+!/kahoot-question-bank-automation/assets/KahootQuizTemplate.xlsx
